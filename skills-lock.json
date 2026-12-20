@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "panda-panda-panda": {
+      "commit": "0ea0cd643fbca1ffcc3f7e4e19b9db71aae8bf33",
+      "computedHash": "1ad6275d13923d3975a6b271fd525f7f79a34b21e749965a3fa705adaf12ed88",
+      "skillPath": "skills/panda-panda-panda/SKILL.md",
+      "source": "mvanhorn/panda-panda-panda",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
